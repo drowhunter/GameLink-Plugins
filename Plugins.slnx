@@ -44,7 +44,9 @@
     <Project Path="plugins/GamepadPlugin/GamepadPlugin.csproj" />
     <Project Path="plugins/GravitreXPlugin/GravitreXPlugin.csproj" />
     <Project Path="plugins/GRebelsPlugin/GRebelsPlugin.csproj" />
+    <Project Path="plugins/GT6Plugin/GT6Plugin.csproj" />
     <Project Path="plugins/GT7Plugin/GT7Plugin.csproj" />
+    <Project Path="plugins/GTSportPlugin/GTSportPlugin.csproj" />
     <Project Path="plugins/Gta5Plugin/Gta5Plugin.csproj" />
     <Project Path="plugins/HelicopterSimulator2021Plugin/HelicopterSimulator2021Plugin.csproj" />
     <Project Path="plugins/HyperstormPlugin/HyperstormPlugin.csproj" />
